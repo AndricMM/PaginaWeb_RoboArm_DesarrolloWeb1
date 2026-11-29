@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+    <script src="../js/script.js" defer></script>
+
     <title>RoboArm</title>
-    <link rel="icon" href="../img/LOGO.png" type="imagen/png">
+    <link rel="icon" href="../img/LOGO.png" type="image/png">
 
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
@@ -34,5 +36,108 @@
             </button>
         </div>
     </header>
+
+    <main>
+        <section id="portada" class="portada">
+            <div class="contenedor portada_contenido">
+                <div class="portada_texto" data-aos="fade-right">
+                    <h1>ROBOARM</h1>
+                    <p class="portada_eslogan">"Más que un brazo, tu libertad."</p>
+                    <a href="#acerca" class="boton">Conoce el proyecto<i class="bi bi-arrow-down-circle icono-boton" aria-hidden="true"></i></a>
+                </div>
+                <img src="../img/LOGO.png" alt="Logo del proyecto ROBOARM" class="portada_imagen" data-aos="fade-left">
+            </div>
+        </section>
+
+        <section id="acerca" class="seccion">
+            <div class="contenedor">
+                <h2 data-aos="fade-up">Acerca del proyecto</h2>
+
+                <div class="tarjetas">
+                    <article class="tarjeta" data-aos="fade-up">
+                        <h3><i class="bi bi-exclamation-triangle icono" aria-hidden="true"></i>Problema que atiende</h3>
+                        <p>[texto]</p>
+                    </article>
+
+                    <article class="tarjeta" data-aos="fade-up" data-aos-delay="100">
+                        <h3><i class="bi bi-bullseye icono" aria-hidden="true"></i>Objetivo general</h3>
+                        <p>[texto]</p>
+                    </article>
+
+                    <article class="tarjeta" data-aos="fade-up" data-aos-delay="200">
+                        <h3><i class="bi bi-lightbulb icono" aria-hidden="true"></i>Solución propuesta</h3>
+                        <p>[texto]</p>
+                    </article>
+
+                    <article class="tarjeta" data-aos="fade-up" data-aos-delay="300">
+                        <h3><i class="bi bi-people icono" aria-hidden="true"></i>¿A quién beneficia?</h3>
+                        <p>[texto]</p>
+                    </article>  
+                </div>
+
+                <div class="alcance">
+                    <article class="tarjeta" data-aos="fade-up">
+                        <h3><i class="bi bi-check-circle icono" aria-hidden="true"></i>¿Qué hace?</h3>
+                        <ul>
+                            <li>[Punto]</li>
+                            <li>[Punto]</li>
+                            <li>[Punto]</li>
+                        </ul>
+                    </article>
+                    
+                    <article class="tarjeta" data-aos="fade-up" data-aos-delay="100">
+                        <h3><i class="bi bi-x-circle icono" aria-hidden="true"></i>¿Qué no hace?</h3>
+                        <ul>
+                            <li>[Punto]</li>
+                            <li>[Punto]</li>
+                            <li>[Punto]</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="equipo" class="seccion seccion-alterna">
+            <div class="contenedor">
+                <h2 data-aos="fade-up">Equipo</h2>
+
+                <div class="tarjetas">
+                    <article class="tarjeta integrante" data-aos="fade-up" data-aos-delay="200">
+                        <img src="../img/integrante1.png" alt="integrante 1" class="integrante_foto">
+                        <h3>[Nombre]</h3>
+                        <p class="integrante_carrera">[Carreta]</p>
+                        <p class="integrante_rol">[Rol]</p>
+                        <p>[Aportacion]</p>
+                    </article>
+
+                    <article class="tarjeta integrante" data-aos="fade-up" data-aos-delay="200">
+                        <img src="../img/integrante2.png" alt="integrante 1" class="integrante_foto">
+                        <h3>[Nombre]</h3>
+                        <p class="integrante_carrera">[Carreta]</p>
+                        <p class="integrante_rol">[Rol]</p>
+                        <p>[Aportacion]</p>
+                    </article>
+
+                    <article class="tarjeta integrante" data-aos="fade-up" data-aos-delay="200">
+                        <img src="../img/integrante3.png" alt="integrante 1" class="integrante_foto">
+                        <h3>[Nombre]</h3>
+                        <p class="integrante_carrera">[Carreta]</p>
+                        <p class="integrante_rol">[Rol]</p>
+                        <p>[Aportacion]</p>
+                    </article>
+
+                    <article class="tarjeta integrante" data-aos="fade-up" data-aos-delay="200">
+                        <img src="../img/integrante4.png" alt="integrante 1" class="integrante_foto">
+                        <h3>[Nombre]</h3>
+                        <p class="integrante_carrera">[Carreta]</p>
+                        <p class="integrante_rol">[Rol]</p>
+                        <p>[Aportacion]</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
 </body>
 </html>

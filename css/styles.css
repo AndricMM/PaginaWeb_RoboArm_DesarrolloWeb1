@@ -45,7 +45,7 @@ body {
     font-family: var(--fuente-principal);
     font-size: 1rem;
     line-height: 1.6;
-    color: var(--color-fondo);
+    color: var(--color-texto);
     background-color: var(--color-fondo);
     overflow-x: hidden;
     transition: background-color 0.3s, color 0.3s;
@@ -70,4 +70,180 @@ a {
 .seccion {
     padding: 4rem 0;
     scroll-margin-top: 80px;
+}
+
+.seccion--alterna {
+    background-color: var(--color-fondo-alterno);
+}
+
+h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+h4 {
+    font-size: 1rem;
+    margin: 1rem 0 0.25rem;
+}
+
+ul {
+    padding-left: 1.25rem;
+}
+
+.boton {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--color-boton);
+    color:  #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.boton:hover {
+    background-color: var(--color-boton-hover);
+}
+
+.icono {
+    color: var(--color-primario);
+    margin-right: 0.5rem;
+}
+
+.icono-boton {
+    margin-left: 0.4rem;
+}
+
+.boton-tema {
+    background: none;
+    border: 2px solid var(--color-borde);
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 1.15rem;
+    color: var(--color-texto);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.boton-tema:hover {
+    border-color: var(--color-primario);
+    color: var(--color-primario);
+}
+
+.encabezado {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--color-fondo);
+    box-shadow: 0 2px 6px var(--sombra);
+}
+
+.encabezado_contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: var(--color-texto);
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+.logo_imagen {
+    width: 40px;
+    height: 40px;
+}
+
+.menu_lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    list-style: none;
+    padding: 0;
+}
+
+.menu_lista a {
+    text-decoration: none;
+    color: var(--color-texto);
+    font-weight: 600;
+}
+
+.menu_lista a:hover {
+    color: var(--color-primario);
+}
+
+.portada {
+    padding: 5rem 0;
+    background-color: var(--color-fondo-alterno);
+}
+
+.portada_contenido {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.portada_texto {
+    flex: 1;
+}
+
+.portada_eslogan {
+    font-size: 1.25rem;
+    margin: 1rem 0 2rem;
+}
+
+.portada_imagen {
+    flex: 1;
+    width: 50%;
+    border-radius: 10px;
+}
+
+.tarjetas, .alcance {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.alcance {
+    margin-top: 1.5rem;
+}
+
+.tarjeta {
+    flex: 1 1 240px;
+    background-color: var(--color-fondo);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px var(--sombra);
+}
+
+.integrante {
+    text-align: center;
+}
+
+.integrante_foto {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
 }

@@ -286,6 +286,14 @@ ul {
     gap: 1.5rem;
 }
 
+.galeria_elemento {
+    flex: 1 1 280px;
+    background-color: var(color --color-fondo);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px var(--sombra);
+}
+
 .galeria_elemento img {
     width: 100%;
 }
@@ -354,7 +362,7 @@ ul {
 }
 
 .formulario .boton {
-    align-items: flex-start;
+    align-self: flex-start;
 }
 
 .formulario_exito {
@@ -362,6 +370,19 @@ ul {
     color: #fff;
     padding: 2rem 0;
     text-align: center;
+    font-weight: bold;
+}
+
+.pie {
+    background-color: var(--color-pie);
+    color: #fff;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.pie_proyecto {
+    font-weight: bold;
+    font-size: 1.15rem;
 }
 
 @media (max-width: 768px) {
@@ -399,11 +420,10 @@ ul {
     }
 
     .portada_imagen {
-        flex-direction: column;
-        text-align: center;
+        width: 100%;
     }
 
     .formulario .boton {
-        align-items: stretch;
+        align-self: stretch;
     } 
 }

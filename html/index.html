@@ -21,7 +21,7 @@
                 <span class="logo_texto">ROBOARM</span>
             </a>
 
-            <nav class="menu">
+            <nav class="menu" aria-label="Menú principal">
                 <ul class="menu_lista">
                     <li><a href="#acerca">Acerca del proyecto</a></li>
                     <li><a href="#equipo">Equipo</a></li>
@@ -31,8 +31,8 @@
                 </ul>
             </nav>
 
-            <button type="button" id="boton-tema" class="boton-tema">
-                <i class="bi bi-moon-fill" id="icono-tema"></i>
+            <button type="button" id="boton-tema" class="boton-tema" aria-label="Activar modo oscuro">
+                <i class="bi bi-moon-fill" id="icono-tema" aria-hidden="true"></i>
             </button>
         </div>
     </header>
@@ -97,7 +97,7 @@
             </div>
         </section>
 
-        <section id="equipo" class="seccion seccion-alterna">
+        <section id="equipo" class="seccion seccion--alterna">
             <div class="contenedor">
                 <h2 data-aos="fade-up">Equipo</h2>
 
@@ -105,31 +105,31 @@
                     <article class="tarjeta integrante" data-aos="fade-up" data-aos-delay="200">
                         <img src="../img/integrante1.png" alt="integrante 1" class="integrante_foto">
                         <h3>[Nombre]</h3>
-                        <p class="integrante_carrera">[Carreta]</p>
+                        <p class="integrante_carrera">[Carrera]</p>
                         <p class="integrante_rol">[Rol]</p>
                         <p>[Aportacion]</p>
                     </article>
 
-                    <article class="tarjeta integrante" data-aos="fade-up" data-aos-delay="200">
-                        <img src="../img/integrante2.png" alt="integrante 1" class="integrante_foto">
+                    <article class="tarjeta integrante" data-aos="fade-up" data-aos-delay="300">
+                        <img src="../img/integrante2.png" alt="integrante 2" class="integrante_foto">
                         <h3>[Nombre]</h3>
-                        <p class="integrante_carrera">[Carreta]</p>
+                        <p class="integrante_carrera">[Carrera]</p>
                         <p class="integrante_rol">[Rol]</p>
                         <p>[Aportacion]</p>
                     </article>
 
-                    <article class="tarjeta integrante" data-aos="fade-up" data-aos-delay="200">
-                        <img src="../img/integrante3.png" alt="integrante 1" class="integrante_foto">
+                    <article class="tarjeta integrante" data-aos="fade-up" data-aos-delay="300">
+                        <img src="../img/integrante3.png" alt="integrante 3" class="integrante_foto">
                         <h3>[Nombre]</h3>
-                        <p class="integrante_carrera">[Carreta]</p>
+                        <p class="integrante_carrera">[Carrera]</p>
                         <p class="integrante_rol">[Rol]</p>
                         <p>[Aportacion]</p>
                     </article>
 
-                    <article class="tarjeta integrante" data-aos="fade-up" data-aos-delay="200">
-                        <img src="../img/integrante4.png" alt="integrante 1" class="integrante_foto">
+                    <article class="tarjeta integrante" data-aos="fade-up" data-aos-delay="400">
+                        <img src="../img/integrante4.png" alt="integrante 4" class="integrante_foto">
                         <h3>[Nombre]</h3>
-                        <p class="integrante_carrera">[Carreta]</p>
+                        <p class="integrante_carrera">[Carrera]</p>
                         <p class="integrante_rol">[Rol]</p>
                         <p>[Aportacion]</p>
                     </article>
@@ -137,7 +137,152 @@
             </div>
         </section>
 
-        
+        <section id="proceso" class="seccion">
+            <div class="contenedor">
+                <h2 data-aos="fade-up">Proceso de desarrollo</h2>
+
+                <ol class="linea-tiempo">
+                    <li class="linea-tiempo_paso" data-aos="fade-left">
+                        <h3><i class="bi bi-search icono" aria-hidden="true"></i>Investigación</h3>
+                        <p>[Texto]</p>
+                    </li>
+
+                    <li class="linea-tiempo_paso" data-aos="fade-left" data-aos-delay="100">
+                        <h3><i class="bi bi-pencil-square icono" aria-hidden="true"></i>Diseño</h3>
+                        <p>[Texto]</p>
+                    </li>
+
+                    <li class="linea-tiempo_paso" data-aos="fade-left" data-aos-delay="200">
+                        <h3><i class="bi bi-cpu icono" aria-hidden="true"></i>Prototipo</h3>
+                        <p>[Texto]</p>
+                    </li>
+
+                    <li class="linea-tiempo_paso" data-aos="fade-left" data-aos-delay="300">
+                        <h3><i class="bi bi-clipboard-check icono" aria-hidden="true"></i>Pruebas</h3>
+                        <p>[Texto]</p>
+                    </li>
+
+                    <li class="linea-tiempo_paso" data-aos="fade-left">
+                        <h3><i class="bi bi-trophy icono" aria-hidden="true"></i>Resultado</h3>
+                        <p>[Texto]</p>
+                    </li>
+                </ol>
+
+                <div class="tarjetas">
+                    <article class="tarjeta" data-aos="fade-up" data-aos-delay="100">
+                        <h3><i class="bi bi-code-slash icono" aria-hidden="true"></i>Tecnologías y herramientas</h3>
+                        <ul>
+                            <li>[Texto]</li>
+                            <li>[Texto]</li>
+                            <li>[Texto]</li>
+                        </ul>
+                    </article>
+
+                    <article class="tarjeta" data-aos="fade-up" data-aos-delay="200">
+                        <h3><i class="bi bi-puzzle icono" aria-hidden="true"></i>Reto que enfrentamos</h3>
+                        <p>[Descripcion]</p>
+                        <h4>¿Cómo lo resolvimos?</h4>
+                        <p>[Descripción de la solución]</p>
+                    </article>
+                </div>
+            </div>
+        </section>  
+
+        <section id="resultados" class="seccion seccion--alterna">
+            <div class="contenedor">
+                <h2 data-aos="fade-up">Resultados y galería</h2>
+
+                <div class="galeria">
+                    <figure class="galeria_elemento" data-aos="zoom-in">
+                        <img src="../img/ded.png" alt="Imagen de resultados 1">
+                        <figcaption>[Pie de foto]</figcaption>
+                    </figure>
+
+                    <figure class="galeria_elemento" data-aos="zoom-in" data-aos-delay="100">
+                        <img src="../img/ded.png" alt="Imagen de resultados 2">
+                        <figcaption>[Pie de foto]</figcaption>
+                    </figure>
+
+                    <figure class="galeria_elemento" data-aos="zoom-in" data-aos-delay="200">
+                        <img src="../img/ded.png" alt="Imagen de resultados 3">
+                        <figcaption>[Pie de foto]</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion">
+            <div class="contenedor contacto">
+                <h2 data-aos="fade-up">Contacto</h2>
+
+                <p class="contacto_datos" data-aos="fade-up">
+                    <i class="bi bi-envelope icono" aria-hidden="true"></i>Correo: <a href="mailto:[correo@modelo.edu.mx]">[correo@modelo.edu.mx]</a>
+                </p>
+
+                <form id="formulario" class="formulario" novalidate data-aos="fade-up">
+                    <div class="campo">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                        <span class="campo_error" id="error-nombre"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" required>
+                        <span class="campo_error" id="error-nombre"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono">
+                        <span class="campo_error" id="error-telefono"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="institucion">Institución u organización</label>
+                        <input type="text" id="institucion" name="institucion">
+                        <span class="campo_error" id="error-institucion"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="motivo">Motivo de contacto</label>
+                        <select id="motivo" name="motivo" required>
+                            <option value="">Seleccionar una opción</option>
+                            <option value="informacion">Más información</option>
+                            <option value="colaboracion">Colaboración</option>
+                            <option value="inversion">Inversión o patrocinio</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                        <span class="campo_error" id="error-motivo"></span>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" minlength="20" required></textarea>
+                        <span class="campo_error" id="error-mensaje"></span>
+                    </div>
+
+                    <div class="campo campo--casilla">
+                        <input type="checkbox" id="privacidad" name="privacidad" required>
+                        <label for="privacidad">Acepto que mis datos se usen solo para responder el formulario</label>
+                        <span class="campo_error" id="error-privacidad"></span>
+                    </div>
+
+                    <button type="submit" class="boton">Enviar <i class="bi bi-send icono-boton" aria-hidden="true"></i></button>
+                    <p class="formulario_exito" id="mensaje-exito" hidden><i class="bi bi-check-circle-fill" aria-hidden="true"></i>¡Gracias! Te responderemos pronto</p>
+                </form>
+            </div>
+        </section>
     </main>
+    <footer class="pie">
+        <div class="contenedor">
+            <p class="pie_proyecto">[Nombre]</p>
+            <p>Integrantes: [Nombre], [Nombre], [Nombre] y [Nombre]</p>
+            <p>Materia: Desarrollo Web I</p>
+            <p>Modelo · 2026</p>
+        </div>
+    </footer>
+
+
 </body>
 </html>

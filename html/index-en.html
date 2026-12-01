@@ -12,6 +12,21 @@
 
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <meta name="description" content="ROBOARM: a robotic prosthesis prototype that interprets muscle signals (EMG), plus an app to visualize and practice movements.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ROBOARM">
+    <meta property="og:title" content="ROBOARM | More than an arm, your freedom">
+    <meta property="og:description" content="A robotic prosthesis prototype that interprets muscle signals (EMG), plus an app to visualize and practice movements.">
+    <meta property="og:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/img/og-roboarm.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ROBOARM project logo">
+    <meta property="og:url" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/html/index-en.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_MX">
+    <meta name="twitter:card" content="summary_large_image">
+
 </head>
 <body>
     <header class="encabezado">
@@ -21,12 +36,13 @@
                 <span class="logo_texto">ROBOARM</span>
             </a>
 
-            <nav class="menu" aria-label="Main menu">
+            <nav class="menu" id="menu-principal" aria-label="Main menu">
                 <ul class="menu_lista">
                     <li><a href="#acerca">About the project</a></li>
                     <li><a href="#equipo">Team</a></li>
                     <li><a href="#proceso">Process</a></li>
                     <li><a href="#resultados">Results</a></li>
+                    <li><a href="#faq">FAQ</a></li>
                     <li><a href="#contacto">Contact</a></li>
                 </ul>
             </nav>
@@ -37,6 +53,9 @@
                 </a>
                 <button type="button" id="boton-tema" class="boton-tema" aria-label="Turn on dark mode">
                     <i class="bi bi-moon-fill" id="icono-tema" aria-hidden="true"></i>
+                </button>
+                <button type="button" id="boton-menu" class="boton-menu" aria-hidden="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+                    <i class="bi bi-list" id="icono-menu" aria-hidden="true"></i>
                 </button>
             </div>
         </div>
@@ -216,15 +235,69 @@
             </div>
         </section>
 
-        <section id="contacto" class="seccion">
+        <section id="faq" class="seccion">
+            <div class="contenedor faq">
+                <h2 data-aos="fade-up">Frequently asked questions</h2>
+
+                <div class="faq_item" data-aos="fade-up">
+                    <h3>
+                        <button type="button" class="faq_pregunta" aria-expanded="false" aria-controls="faq-1">
+                            <span>What are EMG signals?</span>
+                            <i class="bi bi-chevron-down faq_icono" aria-hidden="true"></i>
+                        </button>
+                    </h3>
+                    <div class="faq_respuesta" id="faq-1" hidden>
+                        <p>They are the electrical signals muscles produce when they contract. The prosthesis detects them with sensors to know which movement the user wants to make.</p>
+                    </div>
+                </div>
+
+                <div class="faq_item" data-aos="fade-up">
+                    <h3>
+                        <button type="button" class="faq_pregunta" aria-expanded="false" aria-controls="faq-2">
+                            <span>What is the app for?</span>
+                            <i class="bi bi-chevron-down faq_icono" aria-hidden="true"></i>
+                        </button>
+                    </h3>
+                    <div class="faq_respuesta" id="faq-2" hidden>
+                        <p>It lets you visualize and monitor the prosthesis movements, and it offers guided exercises to practice different hand movements.</p>
+                    </div>
+                </div>
+
+                <div class="faq_item" data-aos="fade-up">
+                    <h3>
+                        <button type="button" class="faq_pregunta" aria-expanded="false" aria-controls="faq-3">
+                            <span>Does ROBOARM replace medical care?</span>
+                            <i class="bi bi-chevron-down faq_icono" aria-hidden="true"></i>
+                        </button>
+                    </h3>
+                    <div class="faq_respuesta" id="faq-3" hidden>
+                        <p>No. It is a support tool and does not replace the guidance of a healthcare professional, nor does it perform diagnoses or treatments.</p>
+                    </div>
+                </div>
+
+                <div class="faq_item" data-aos="fade-up">
+                    <h3>
+                        <button type="button" class="faq_pregunta" aria-expanded="false" aria-controls="faq-4">
+                            <span>How can I collaborate with the project?</span>
+                            <i class="bi bi-chevron-down faq_icono" aria-hidden="true"></i>
+                        </button>
+                    </h3>
+                    <div class="faq_respuesta" id="faq-4" hidden>
+                        <p>You can write to us through the contact form and choose "Collaboration" or "Investment or sponsorship".</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion seccion--alterna">
             <div class="contenedor contacto">
                 <h2 data-aos="fade-up">Contact</h2>
 
                 <p class="contacto_datos" data-aos="fade-up">
-                    <i class="bi bi-envelope icono" aria-hidden="true"></i>Email: <a href="mailto:[correo@modelo.edu.mx]">[correo@modelo.edu.mx]</a>
+                    <i class="bi bi-envelope icono" aria-hidden="true"></i>Email: <a href="mailto:[correo@modelo.edu.mx]">ser.cliente_roboarm@gmail.com</a>
                 </p>
 
-                <form id="formulario" class="formulario" novalidate data-aos="fade-up">
+                <form id="formulario" class="formulario" action="https://formspree.io/f/myewqakz" novalidate data-aos="fade-up">
                     <div class="campo">
                         <label for="nombre">Full name</label>
                         <input type="text" id="nombre" name="nombre" required>
@@ -233,7 +306,7 @@
 
                     <div class="campo">
                         <label for="correo">Email address</label>
-                        <input type="email" id="correo" name="correo" required>
+                        <input type="email" id="correo" name="email" required>
                         <span class="campo_error" id="error-correo"></span>
                     </div>
 
@@ -275,6 +348,7 @@
 
                     <button type="submit" class="boton">Send <i class="bi bi-send icono-boton" aria-hidden="true"></i></button>
                     <p class="formulario_exito" id="mensaje-exito" hidden><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Thank you! We'll get back to you soon</p>
+                    <p class="formulario_fallo" id="mensaje-fallo" hidden><i class="bi bi-exclamation-circle-fill" aria-hidden="true"></i> The message could not be sent. Please try again later.</p>
                 </form>
             </div>
         </section>

@@ -1,5 +1,7 @@
 const formulario = document.getElementById("formulario");
 const mensajeExito = document.getElementById("mensaje-exito");
+const mensajeFallo = document.getElementById("mensaje-fallo");
+const botonEnviar = formulario.querySelector('button[type="submit"]');
 
 const campos = ["nombre", "correo", "telefono", "institucion", "motivo", "mensaje", "privacidad"];
 
@@ -55,6 +57,7 @@ campos.forEach(function(id) {
 formulario.addEventListener("submit", function(evento){
     evento.preventDefault();
     mensajeExito.hidden = true;
+    mensajeFallo.hidden = true;
     let formularioValido = true;
 
     campos.forEach(function(id) {
@@ -72,8 +75,27 @@ formulario.addEventListener("submit", function(evento){
         return;
     }
 
-    mensajeExito.hidden = false;
-    formulario.reset();
+        botonEnviar.disabled = true;
+
+    fetch(formulario.action, {
+        method: "POST",
+        body: new FormData(formulario),
+        headers: { "Accept": "application/json" }
+    })
+    .then(function (respuesta) {
+        if (respuesta.ok) {
+            mensajeExito.hidden = false;
+            formulario.reset();
+        } else {
+            mensajeFallo.hidden = false;
+        }
+    })
+    .catch(function () {
+        mensajeFallo.hidden = false;
+    })
+    .finally(function () {
+        botonEnviar.disabled = false;
+    });
 });
 
 const botonTema = document.getElementById("boton-tema");
@@ -98,6 +120,46 @@ botonTema.addEventListener("click", function() {
     try {
         localStorage.setItem("tema", oscuro ? "oscuro" : "claro");
     } catch(e){}
+});
+
+const botonMenu = document.getElementById("boton-menu");
+const menu = document.getElementById("menu-principal");
+const iconoMenu = document.getElementById("icono-menu");
+const enIngles = document.documentElement.lang === "en";
+
+function cambiarMenu(abrir) {
+    menu.classList.toggle("menu--abierto", abrir);
+    botonMenu.setAttribute("aria-expanded", abrir);
+    iconoMenu.className = abrir ? "bi bi-x-lg" : "bi bi-list";
+
+    if (enIngles) {
+        botonMenu.setAttribute("aria-label", abrir ? "Close menu" : "Open menu");
+    } else {
+        botonMenu.setAttribute("aria-label", abrir ? "Cerrar menú" : "Abrir menú");
+    }
+}
+
+botonMenu.addEventListener("click", function () {
+    const abierto = menu.classList.contains("menu--abierto");
+    cambiarMenu(!abierto);
+});
+
+menu.querySelectorAll("a").forEach(function (enlace) {
+    enlace.addEventListener("click", function () {
+        cambiarMenu(false);
+    });
+});
+
+const preguntasFaq = document.querySelectorAll(".faq_pregunta");
+
+preguntasFaq.forEach(function (boton) {
+    boton.addEventListener("click", function () {
+        const abierta = boton.getAttribute("aria-expanded") === "true";
+        const respuesta = document.getElementById(boton.getAttribute("aria-controls"));
+
+        boton.setAttribute("aria-expanded", !abierta);
+        respuesta.hidden = abierta;
+    });
 });
 
 if (typeof AOS !== "undefined") {

@@ -168,6 +168,25 @@ ul {
     color: var(--color-primario);
 }
 
+.boton-menu {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: 2px solid var(--color-borde);
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 1.3rem;
+    color: var(--color-texto);
+    cursor: pointer;
+}
+
+.boton-menu:hover {
+    border-color: var(--color-primario);
+    color: var(--color-primario);
+}
+
 .encabezado {
     position: sticky;
     top: 0;
@@ -397,6 +416,11 @@ ul {
     font-weight: bold;
 }
 
+.formulario_fallo {
+    color: var(--color-error);
+    font-weight: bold;
+}
+
 .pie {
     background-color: var(--color-pie);
     color: #fff;
@@ -409,33 +433,88 @@ ul {
     font-size: 1.15rem;
 }
 
+.faq {
+    max-width: 800px;
+}
+
+.faq_item {
+    background-color: var(--color-fondo);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px var(--sombra);
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+
+.faq_item h3 {
+    margin: 0;
+}
+
+.faq_pregunta {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.1rem 1.5rem;
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--color-texto);
+    text-align: left;
+    cursor: pointer;
+}
+
+.faq_pregunta:hover {
+    color: var(--color-primario);
+}
+
+.faq_icono {
+    color: var(--color-primario);
+    transition: transform 0.3s;
+}
+
+.faq_pregunta[aria-expanded="true"] .faq_icono {
+    transform: rotate(180deg);
+}
+
+.faq_respuesta {
+    padding: 0 1.5rem 1.25rem;
+}
+
 @media (max-width: 768px) {
     h1 {
         font-size: 2rem;
     }
-    
+
     h2 {
         font-size: 1.6rem;
     }
 
     .encabezado_contenido {
-        flex-direction: column;
-        gap: 0.75rem;
+        flex-wrap: wrap;
     }
 
-    .encabezado_acciones {
-        position: absolute;
-        top: 1rem;
-        right: 5%;
+    .boton-menu {
+        display: flex;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        order: 3;
+    }
+
+    .menu--abierto {
+        display: block;
     }
 
     .menu_lista {
-        justify-content: center;
-        gap: 0.75rem 1rem;
-    }
-
-    .seccion {
-        scroll-margin-top: 140px;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+        padding-top: 1rem;
     }
 
     .portada_contenido {
@@ -449,5 +528,5 @@ ul {
 
     .formulario .boton {
         align-self: stretch;
-    } 
+    }
 }

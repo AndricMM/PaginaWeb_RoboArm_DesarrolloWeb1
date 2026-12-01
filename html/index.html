@@ -12,6 +12,21 @@
 
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <meta name="description" content="ROBOARM: prototipo de prótesis robótica que interpreta señales musculares (EMG) y una app para visualizar y practicar movimientos.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ROBOARM">
+    <meta property="og:title" content="ROBOARM | Más que un brazo, tu libertad">
+    <meta property="og:description" content="Prototipo de prótesis robótica que interpreta señales musculares (EMG) y una app para visualizar y practicar movimientos.">
+    <meta property="og:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/img/og-roboarm.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logo del proyecto ROBOARM">
+    <meta property="og:url" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/html/index.html">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+
 </head>
 <body>
     <header class="encabezado">
@@ -21,12 +36,13 @@
                 <span class="logo_texto">ROBOARM</span>
             </a>
 
-            <nav class="menu" aria-label="Menú principal">
+            <nav class="menu" id="menu-principal" aria-label="Menú principal">
                 <ul class="menu_lista">
                     <li><a href="#acerca">Acerca del proyecto</a></li>
                     <li><a href="#equipo">Equipo</a></li>
                     <li><a href="#proceso">Proceso</a></li>
                     <li><a href="#resultados">Resultados</a></li>
+                    <li><a href="#faq">Preguntas frecuentes</a></li>
                     <li><a href="#contacto">Contacto</a></li>
                 </ul>
             </nav>
@@ -37,6 +53,9 @@
                 </a>
                 <button type="button" id="boton-tema" class="boton-tema" aria-label="Activar modo oscuro">
                     <i class="bi bi-moon-fill" id="icono-tema" aria-hidden="true"></i>
+                </button>
+                <button type="button" id="boton-menu" class="boton-menu" aria-hidden="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+                    <i class="bi bi-list" id="icono-menu" aria-hidden="true"></i>
                 </button>
             </div>
         </div>
@@ -179,7 +198,7 @@
                         <ul>
                             <li>Sensores electromiográficos (EMG).</li>
                             <li>Visión artificial y detección de movimientos mediante cámara.</li>
-                            <li>- Herramientas de diseño y desarrollo de interfaces de usuario.</li>
+                            <li>Herramientas de diseño y desarrollo de interfaces de usuario.</li>
                         </ul>
                     </article>
 
@@ -216,15 +235,69 @@
             </div>
         </section>
 
-        <section id="contacto" class="seccion">
+        <section id="faq" class="seccion">
+            <div class="contenedor faq">
+                <h2 data-aos="fade-up">Preguntas frecuentes</h2>
+
+                <div class="faq_item" data-aos="fade-up">
+                    <h3>
+                        <button type="button" class="faq_pregunta" aria-expanded="false" aria-controls="faq-1">
+                            <span>¿Qué son las señales EMG?</span>
+                            <i class="bi bi-chevron-down faq_icono" aria-hidden="true"></i>
+                        </button>
+                    </h3>
+                    <div class="faq_respuesta" id="faq-1" hidden>
+                        <p>Son las señales eléctricas que producen los músculos al contraerse. La prótesis las detecta con sensores para saber qué movimiento quiere hacer el usuario.</p>
+                    </div>
+                </div>
+
+                <div class="faq_item" data-aos="fade-up">
+                    <h3>
+                        <button type="button" class="faq_pregunta" aria-expanded="false" aria-controls="faq-2">
+                            <span>¿Para qué sirve la aplicación?</span>
+                            <i class="bi bi-chevron-down faq_icono" aria-hidden="true"></i>
+                        </button>
+                    </h3>
+                    <div class="faq_respuesta" id="faq-2" hidden>
+                        <p>Permite visualizar y monitorear los movimientos de la prótesis, y ofrece ejercicios guiados para practicar diferentes movimientos de la mano.</p>
+                    </div>
+                </div>
+
+                <div class="faq_item" data-aos="fade-up">
+                    <h3>
+                        <button type="button" class="faq_pregunta" aria-expanded="false" aria-controls="faq-3">
+                            <span>¿ROBOARM sustituye la atención médica?</span>
+                            <i class="bi bi-chevron-down faq_icono" aria-hidden="true"></i>
+                        </button>
+                    </h3>
+                    <div class="faq_respuesta" id="faq-3" hidden>
+                        <p>No. Es una herramienta de apoyo y no reemplaza la orientación de un profesional de la salud, ni realiza diagnósticos o tratamientos.</p>
+                    </div>
+                </div>
+
+                <div class="faq_item" data-aos="fade-up">
+                    <h3>
+                        <button type="button" class="faq_pregunta" aria-expanded="false" aria-controls="faq-4">
+                            <span>¿Cómo puedo colaborar con el proyecto?</span>
+                            <i class="bi bi-chevron-down faq_icono" aria-hidden="true"></i>
+                        </button>
+                    </h3>
+                    <div class="faq_respuesta" id="faq-4" hidden>
+                        <p>Puedes escribirnos desde el formulario de contacto y elegir la opción "Colaboración" o "Inversión o patrocinio".</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion seccion--alterna">
             <div class="contenedor contacto">
                 <h2 data-aos="fade-up">Contacto</h2>
 
                 <p class="contacto_datos" data-aos="fade-up">
-                    <i class="bi bi-envelope icono" aria-hidden="true"></i>Correo: <a href="mailto:[correo@modelo.edu.mx]">[correo@modelo.edu.mx]</a>
+                    <i class="bi bi-envelope icono" aria-hidden="true"></i>Correo: <a href="mailto:[correo@modelo.edu.mx]">ser.cliente.roboarm@gmail.com</a>
                 </p>
 
-                <form id="formulario" class="formulario" novalidate data-aos="fade-up">
+                <form id="formulario" class="formulario" action="https://formspree.io/f/myewqakz" novalidate data-aos="fade-up">
                     <div class="campo">
                         <label for="nombre">Nombre completo</label>
                         <input type="text" id="nombre" name="nombre" required>
@@ -233,7 +306,7 @@
 
                     <div class="campo">
                         <label for="correo">Correo electrónico</label>
-                        <input type="email" id="correo" name="correo" required>
+                        <input type="email" id="correo" name="email" required>
                         <span class="campo_error" id="error-correo"></span>
                     </div>
 
@@ -275,6 +348,7 @@
 
                     <button type="submit" class="boton">Enviar <i class="bi bi-send icono-boton" aria-hidden="true"></i></button>
                     <p class="formulario_exito" id="mensaje-exito" hidden><i class="bi bi-check-circle-fill" aria-hidden="true"></i>¡Gracias! Te responderemos pronto</p>
+                    <p class="formulario_fallo" id="mensaje-fallo" hidden><i class="bi bi-exclamation-circle-fill" aria-hidden="true"></i> No se pudo enviar el mensaje. Inténtalo de nuevo más tarde.</p>
                 </form>
             </div>
         </section>

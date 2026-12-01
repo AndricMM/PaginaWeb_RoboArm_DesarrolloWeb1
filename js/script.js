@@ -1,5 +1,5 @@
 const formulario = document.getElementById("formulario");
-const mensajeExito = document.getElementById("mensaje-exito")
+const mensajeExito = document.getElementById("mensaje-exito");
 
 const campos = ["nombre", "correo", "telefono", "institucion", "motivo", "mensaje", "privacidad"];
 
@@ -15,18 +15,18 @@ function obtenerError(campo) {
             return "Debes aceptar el aviso de privacidad";
         }
         if (campo.tagName === "SELECT") {
-            return "Seleciona un motivo de contacto";
+            return "Selecciona un motivo de contacto";
         }
-        return "Este campo es obligatorio"
+        return "Este campo es obligatorio";
     }
 
     if (validez.typeMismatch && campo.type === "email") {
-        return "Escribe un correo electrónico valida (ejemplo: nombre@correo.com)";
+        return "Escribe un correo electrónico valido (ejemplo: nombre@correo.com)";
     }
     if (validez.tooShort) {
-        return "El mensaje debe tener al menos" + campo.minLength + "caracteres (llevas" + campo.value.length + ")";
+        return "El mensaje debe tener al menos " + campo.minLength + " caracteres (llevas" + campo.value.length + ")";
     }
-    return "Revisar este campo";
+    return "Revisa este campo";
 }
 
 function validarCampo(campo) {
@@ -40,10 +40,10 @@ function validarCampo(campo) {
     } else {
         contenedor.classList.remove("campo--invalido");
     }
-    return error == "";
+    return error === "";
 }
 
-campo.forEach(function(id) {
+campos.forEach(function(id) {
     const campo = document.getElementById(id);
     const evento = (campo.type === "checkbox" || campo.tagName === "SELECT") ? "change" : "input";
 
@@ -57,7 +57,7 @@ formulario.addEventListener("submit", function(evento){
     mensajeExito.hidden = true;
     let formularioValido = true;
 
-    campo.forEach(function(id) {
+    campos.forEach(function(id) {
         const campo = document.getElementById(id);
         if (!validarCampo(campo)) {
             formularioValido = false;
@@ -65,11 +65,11 @@ formulario.addEventListener("submit", function(evento){
     });
 
     if (!formularioValido) {
-        const primerError = formulario.querySelector(".campo--invalido input, campo--invalido select, .campo--invalido textarea");
+        const primerError = formulario.querySelector(".campo--invalido input, .campo--invalido select, .campo--invalido textarea");
         if (primerError) {
             primerError.focus();
         }
-        return
+        return;
     }
 
     mensajeExito.hidden = false;
@@ -81,7 +81,7 @@ const iconoTema = document.getElementById("icono-tema");
 
 function aplicarTema(oscuro) {
     document.body.classList.toggle("oscuro", oscuro);
-    iconoTema.className = oscuro ? "bi bi-sun-fil" : "bi bi-moon-fill";
+    iconoTema.className = oscuro ? "bi bi-sun-fill" : "bi bi-moon-fill";
     botonTema.setAttribute("aria-label", oscuro ? "Activar modo claro" : "Activar modo oscuro");
 }
 
@@ -102,6 +102,7 @@ botonTema.addEventListener("click", function() {
 
 if (typeof AOS !== "undefined") {
     AOS.init({
-        duration: 800, once: true
+        duration: 800, 
+        once: true
     });
 }

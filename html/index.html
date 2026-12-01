@@ -31,9 +31,14 @@
                 </ul>
             </nav>
 
-            <button type="button" id="boton-tema" class="boton-tema" aria-label="Activar modo oscuro">
-                <i class="bi bi-moon-fill" id="icono-tema" aria-hidden="true"></i>
-            </button>
+            <div class="encabezado_acciones">
+                <a href="index-en.html" class="boton-idioma" aria-label="Cambiar idioma">
+                    <i class="bi bi-translate" aria-hidden="true"></i>
+                </a>
+                <button type="button" id="boton-tema" class="boton-tema" aria-label="Activar modo oscuro">
+                    <i class="bi bi-moon-fill" id="icono-tema" aria-hidden="true"></i>
+                </button>
+            </div>
         </div>
     </header>
 
@@ -229,7 +234,7 @@
                     <div class="campo">
                         <label for="correo">Correo electrónico</label>
                         <input type="email" id="correo" name="correo" required>
-                        <span class="campo_error" id="error-nombre"></span>
+                        <span class="campo_error" id="error-correo"></span>
                     </div>
 
                     <div class="campo">

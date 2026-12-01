@@ -144,6 +144,30 @@ ul {
     color: var(--color-primario);
 }
 
+.encabezado_acciones {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.boton-idioma {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 2px solid var(--color-borde);
+    border-radius: 50%;
+    font-size: 1.15rem;
+    color: var(--color-texto);
+    text-decoration: none;
+}
+
+.boton-idioma:hover {
+    border-color: var(--color-primario);
+    color: var(--color-primario);
+}
+
 .encabezado {
     position: sticky;
     top: 0;
@@ -399,7 +423,7 @@ ul {
         gap: 0.75rem;
     }
 
-    .boton-tema {
+    .encabezado_acciones {
         position: absolute;
         top: 1rem;
         right: 5%;

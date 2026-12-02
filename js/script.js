@@ -5,6 +5,16 @@ const botonEnviar = formulario.querySelector('button[type="submit"]');
 
 const campos = ["nombre", "correo", "telefono", "institucion", "motivo", "mensaje", "privacidad"];
 
+const enIngles = document.documentElement.lang === "en";
+
+const mensajesError = {
+    privacidad: enIngles ? "You must accept the privacy notice" : "Debes aceptar el aviso de privacidad",
+    motivo: enIngles ? "Select a reason for contact" : "Selecciona un motivo de contacto",
+    obligatorio: enIngles ? "This field is required" : "Este campo es obligatorio",
+    correo: enIngles ? "Enter a valid email address (example: name@email.com)" : "Escribe un correo electrónico válido (ejemplo: nombre@correo.com)",
+    revisa: enIngles ? "Please check this field" : "Revisa este campo"
+};
+
 function obtenerError(campo) {
     const validez = campo.validity;
 
@@ -14,21 +24,24 @@ function obtenerError(campo) {
 
     if (validez.valueMissing) {
         if (campo.type === "checkbox") {
-            return "Debes aceptar el aviso de privacidad";
+            return mensajesError.privacidad;
         }
         if (campo.tagName === "SELECT") {
-            return "Selecciona un motivo de contacto";
+            return mensajesError.motivo;
         }
-        return "Este campo es obligatorio";
+        return mensajesError.obligatorio;
     }
 
     if (validez.typeMismatch && campo.type === "email") {
-        return "Escribe un correo electrónico valido (ejemplo: nombre@correo.com)";
+        return mensajesError.correo;
     }
     if (validez.tooShort) {
-        return "El mensaje debe tener al menos " + campo.minLength + " caracteres (llevas" + campo.value.length + ")";
+        if (enIngles) {
+            return "The message must be at least " + campo.minLength + " characters long (you have " + campo.value.length + ")";
+        }
+        return "El mensaje debe tener al menos " + campo.minLength + " caracteres (llevas " + campo.value.length + ")";
     }
-    return "Revisa este campo";
+    return mensajesError.revisa;
 }
 
 function validarCampo(campo) {
@@ -125,7 +138,6 @@ botonTema.addEventListener("click", function() {
 const botonMenu = document.getElementById("boton-menu");
 const menu = document.getElementById("menu-principal");
 const iconoMenu = document.getElementById("icono-menu");
-const enIngles = document.documentElement.lang === "en";
 
 function cambiarMenu(abrir) {
     menu.classList.toggle("menu--abierto", abrir);
